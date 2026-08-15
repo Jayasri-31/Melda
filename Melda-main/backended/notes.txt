@@ -1,0 +1,17 @@
+file strucutre
+therapy-backend/
+│
+├── config/          → DB connection
+├── controllers/     → Logic (what happens)
+├── routes/          → API routes
+├── models/          → DB queries
+├── middleware/      → Auth, validation
+├── services/        → Business logic (optional but good)
+├── utils/           → Helpers
+├── .env
+├── app.js
+└── server.js
+
+////////////////
+npx ngrok http 5000
+

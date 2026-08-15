@@ -1,0 +1,31 @@
+-- ============================================================
+--  DIARY SCHEMA  (add to your existing SQL database)
+-- ============================================================
+
+-- Journal entries (one per user per date; update on conflict)
+CREATE TABLE IF NOT EXISTS journals (
+  id           INT AUTO_INCREMENT PRIMARY KEY,
+  user_id      INT          NOT NULL,
+  entry_date   DATE         NOT NULL,
+  text         TEXT         NOT NULL,
+  color        VARCHAR(20)  NOT NULL DEFAULT 'default',
+  created_at   TIMESTAMP    DEFAULT CURRENT_TIMESTAMP,
+  updated_at   TIMESTAMP    DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY unique_user_date (user_id, entry_date),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+-- To-do items (many per user per date)
+CREATE TABLE IF NOT EXISTS todos (
+  id           INT AUTO_INCREMENT PRIMARY KEY,
+  user_id      INT          NOT NULL,
+  todo_date    DATE         NOT NULL,
+  text         VARCHAR(500) NOT NULL,
+  done         TINYINT(1)   NOT NULL DEFAULT 0,
+  created_at   TIMESTAMP    DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+-- Indexes for fast date-range queries
+CREATE INDEX idx_journals_user_date ON journals (user_id, entry_date);
+CREATE INDEX idx_todos_user_date    ON todos    (user_id, todo_date);

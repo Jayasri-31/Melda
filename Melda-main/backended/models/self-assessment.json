@@ -1,0 +1,252 @@
+
+
+{
+  "assessments": [
+
+    {
+      "id": "stress",
+      "title": "Stress & Calm Check",
+      "description": "How overwhelmed or tense you've been feeling recently.",
+      "scale": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+
+      "questions": [
+        { "id": 1, "text": "I feel mentally overloaded", "reverse": false },
+        { "id": 2, "text": "I have too many thoughts at once", "reverse": false },
+        { "id": 3, "text": "I feel rushed even when I have enough time", "reverse": false },
+        { "id": 4, "text": "My body feels tense (neck, shoulders, etc.)", "reverse": false },
+        { "id": 5, "text": "I find it hard to relax", "reverse": false },
+        { "id": 6, "text": "Small things easily irritate me", "reverse": false },
+        { "id": 7, "text": "I feel emotionally overwhelmed", "reverse": false },
+        { "id": 8, "text": "I struggle to switch off my mind", "reverse": false },
+        { "id": 9, "text": "I feel calm during the day", "reverse": true },
+        { "id": 10, "text": "I take breaks that help me recharge", "reverse": true },
+        { "id": 11, "text": "I can manage my stress effectively", "reverse": true },
+        { "id": 12, "text": "I feel in control of my day", "reverse": true },
+        { "id": 13, "text": "I have trouble sleeping due to stress", "reverse": false },
+        { "id": 14, "text": "I feel physically tired without much activity", "reverse": false },
+        { "id": 15, "text": "I can slow down and breathe when needed", "reverse": true }
+      ],
+
+     "results": [
+  {
+    "level": "low",
+    "minScore": 15,
+    "maxScore": 35,
+    "message": "Your stress looks quite low — you're doing well. You can try a small calming activity to stay balanced.",
+    "activities": ["breathing_4_4_4", "mindful_walk"]
+  },
+  {
+    "level": "moderate",
+    "minScore": 36,
+    "maxScore": 55,
+    "message": "You seem a bit stressed lately. A short reset might help you feel more at ease.",
+    "activities": ["breathing_4_4_4", "5_min_reset", "body_relax_scan"]
+  },
+  {
+    "level": "high",
+    "minScore": 56,
+    "maxScore": 75,
+    "message": "Your stress feels quite high right now. Let’s slow things down with a small calming step.",
+    "activities": ["grounding_5_4_3_2_1", "guided_breathing", "thought_pause"]
+  }
+]
+    },
+
+    {
+      "id": "mood",
+      "title": "Mood & Energy Check",
+      "description": "How your emotional and energy levels have been recently.",
+      "scale": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+
+      "questions": [
+        { "id": 1, "text": "I feel low energy during the day", "reverse": false },
+        { "id": 2, "text": "I lose interest in things I usually enjoy", "reverse": false },
+        { "id": 3, "text": "I feel emotionally flat or dull", "reverse": false },
+        { "id": 4, "text": "I feel tired even after resting", "reverse": false },
+        { "id": 5, "text": "I struggle to feel motivated", "reverse": false },
+        { "id": 6, "text": "I feel disconnected from people", "reverse": false },
+        { "id": 7, "text": "I find it hard to enjoy my day", "reverse": false },
+        { "id": 8, "text": "I feel hopeful about things", "reverse": true },
+        { "id": 9, "text": "I feel positive about my day", "reverse": true },
+        { "id": 10, "text": "I feel mentally refreshed", "reverse": true },
+        { "id": 11, "text": "I enjoy small daily activities", "reverse": true },
+        { "id": 12, "text": "I feel emotionally stable", "reverse": true },
+        { "id": 13, "text": "I feel engaged in what I do", "reverse": true },
+        { "id": 14, "text": "I feel like I have something to look forward to", "reverse": true },
+        { "id": 15, "text": "I feel mentally drained most of the time", "reverse": false }
+      ],
+
+      "results": [
+  {
+    "level": "low",
+    "minScore": 15,
+    "maxScore": 35,
+    "message": "Your mood seems steady — that’s a good place to be. You can try a small activity to keep it going.",
+    "activities": ["gratitude_3_things", "light_walk"]
+  },
+  {
+    "level": "moderate",
+    "minScore": 36,
+    "maxScore": 55,
+    "message": "You might be feeling a bit low or drained. A gentle activity could help lift your energy.",
+    "activities": ["behavioral_activation_small_step", "music_reset", "sunlight_exposure"]
+  },
+  {
+    "level": "high",
+    "minScore": 56,
+    "maxScore": 75,
+    "message": "Your energy seems quite low right now. Let’s start with a very small step to ease into things.",
+    "activities": ["micro_action_5min", "routine_reset", "self_kindness_note"]
+  }
+]
+    },
+
+    {
+      "id": "motivation",
+      "title": "Motivation & Action Check",
+      "description": "Understanding how easily you start and complete tasks.",
+      "scale": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+
+      "questions": [
+        { "id": 1, "text": "I delay starting important tasks", "reverse": false },
+        { "id": 2, "text": "I struggle to get started even on small tasks", "reverse": false },
+        { "id": 3, "text": "I avoid tasks that feel difficult", "reverse": false },
+        { "id": 4, "text": "I lose focus quickly", "reverse": false },
+        { "id": 5, "text": "I feel stuck when I need to act", "reverse": false },
+        { "id": 6, "text": "I get distracted easily", "reverse": false },
+        { "id": 7, "text": "I procrastinate even when tasks are important", "reverse": false },
+        { "id": 8, "text": "I complete tasks I plan to do", "reverse": true },
+        { "id": 9, "text": "I feel productive most days", "reverse": true },
+        { "id": 10, "text": "I start tasks without overthinking", "reverse": true },
+        { "id": 11, "text": "I stay focused until tasks are done", "reverse": true },
+        { "id": 12, "text": "I follow through on my plans", "reverse": true },
+        { "id": 13, "text": "I feel capable of handling my tasks", "reverse": true },
+        { "id": 14, "text": "I manage my time effectively", "reverse": true },
+        { "id": 15, "text": "I feel overwhelmed before starting tasks", "reverse": false }
+      ],
+
+      "results": [
+  {
+    "level": "low",
+    "minScore": 15,
+    "maxScore": 35,
+    "message": "Your motivation looks steady — you're on track. You can try a focus block to keep the momentum.",
+    "activities": ["goal_planning_light", "focus_block_25min"]
+  },
+  {
+    "level": "moderate",
+    "minScore": 36,
+    "maxScore": 55,
+    "message": "Getting started may feel a bit hard sometimes. A small step could make it easier.",
+    "activities": ["5_min_rule_start", "task_breakdown", "distraction_remove"]
+  },
+  {
+    "level": "high",
+    "minScore": 56,
+    "maxScore": 75,
+    "message": "Starting tasks feels tough right now. Let’s begin with something very small and manageable.",
+    "activities": ["micro_task_start", "environment_reset", "gentle_structure_day"]
+  }
+]
+    },
+
+    {
+      "id": "thoughts",
+      "title": "Thoughts & Mindset Check",
+      "description": "Understanding your thinking patterns and mental clarity.",
+      "scale": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+
+      "questions": [
+        { "id": 1, "text": "I overthink situations", "reverse": false },
+        { "id": 2, "text": "My mind feels crowded with thoughts", "reverse": false },
+        { "id": 3, "text": "I focus on negative possibilities", "reverse": false },
+        { "id": 4, "text": "I find it hard to let go of thoughts", "reverse": false },
+        { "id": 5, "text": "I doubt myself often", "reverse": false },
+        { "id": 6, "text": "I replay past situations in my mind", "reverse": false },
+        { "id": 7, "text": "I worry about future outcomes frequently", "reverse": false },
+        { "id": 8, "text": "I can observe my thoughts without stress", "reverse": true },
+        { "id": 9, "text": "I think in a balanced way", "reverse": true },
+        { "id": 10, "text": "I can redirect my thinking when needed", "reverse": true },
+        { "id": 11, "text": "I feel mentally clear most of the time", "reverse": true },
+        { "id": 12, "text": "I can challenge negative thoughts", "reverse": true },
+        { "id": 13, "text": "I feel confident in my thinking", "reverse": true },
+        { "id": 14, "text": "I can let thoughts pass without reacting", "reverse": true },
+        { "id": 15, "text": "I feel stuck in negative thinking loops", "reverse": false }
+      ],
+
+      "results": [
+  {
+    "level": "low",
+    "minScore": 15,
+    "maxScore": 35,
+    "message": "Your thinking feels clear and balanced. You can keep it steady with a light reflection activity.",
+    "activities": ["mind_observe_technique", "journaling_light"]
+  },
+  {
+    "level": "moderate",
+    "minScore": 36,
+    "maxScore": 55,
+    "message": "You may be overthinking at times. A small pause can help you reset your thoughts.",
+    "activities": ["thought_labeling", "cognitive_reframe_simple", "breathing_pause"]
+  },
+  {
+    "level": "high",
+    "minScore": 56,
+    "maxScore": 75,
+    "message": "Your mind feels quite busy right now. Let’s gently slow it down with a simple exercise.",
+    "activities": ["thought_defusion", "grounding_exercise", "mental_reset_journal"]
+  }
+]
+    },
+
+    {
+      "id": "sleep",
+      "title": "Sleep & Recovery Check",
+      "description": "How well your sleep and recovery support your daily functioning.",
+      "scale": ["Never", "Rarely", "Sometimes", "Often", "Always"],
+
+      "questions": [
+        { "id": 1, "text": "I struggle to fall asleep", "reverse": false },
+        { "id": 2, "text": "I wake up frequently during the night", "reverse": false },
+        { "id": 3, "text": "I wake up feeling tired", "reverse": false },
+        { "id": 4, "text": "I don’t feel rested after sleep", "reverse": false },
+        { "id": 5, "text": "My sleep schedule is irregular", "reverse": false },
+        { "id": 6, "text": "I use my phone late into the night", "reverse": false },
+        { "id": 7, "text": "I feel sleepy during the day", "reverse": false },
+        { "id": 8, "text": "I fall asleep easily", "reverse": true },
+        { "id": 9, "text": "I sleep through the night", "reverse": true },
+        { "id": 10, "text": "I wake up feeling refreshed", "reverse": true },
+        { "id": 11, "text": "I maintain a consistent sleep schedule", "reverse": true },
+        { "id": 12, "text": "I limit screen use before sleep", "reverse": true },
+        { "id": 13, "text": "I feel physically recovered after rest", "reverse": true },
+        { "id": 14, "text": "I get enough sleep for my needs", "reverse": true },
+        { "id": 15, "text": "My sleep quality affects my mood", "reverse": false }
+      ],
+
+      "results": [
+  {
+    "level": "low",
+    "minScore": 15,
+    "maxScore": 35,
+    "message": "Your sleep looks healthy — nice work. You can keep it consistent with a simple routine.",
+    "activities": ["maintain_sleep_routine", "light_stretch"]
+  },
+  {
+    "level": "moderate",
+    "minScore": 36,
+    "maxScore": 55,
+    "message": "Your sleep could be a bit better. A small night routine might help you rest more deeply.",
+    "activities": ["sleep_hygiene_reset", "screen_limit", "wind_down_routine"]
+  },
+  {
+    "level": "high",
+    "minScore": 56,
+    "maxScore": 75,
+    "message": "Your sleep seems quite disturbed. Let’s try a calming step to help your body unwind.",
+    "activities": ["night_routine_reset", "guided_sleep_audio", "breathing_for_sleep"]
+  }
+]
+    }
+
+  ]
+}
